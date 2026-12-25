@@ -5,96 +5,100 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maryam & Rayan ❤️</title>
+
 <style>
-  body {
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #a83260;
   background: linear-gradient(135deg, #ffe6f0, #fff0f5, #fce4ec);
-  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #d63384;
+}
+
+h2 {
+  color: #c2185b;
 }
 
 .card {
-  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.2);
+  background: white;
+  padding: 25px;
+  margin: 22px auto;
+  max-width: 600px;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px rgba(255,105,180,0.2);
   border: 1px solid #ffd1e3;
-  border-radius: 20px;
-  transition: transform 0.3s ease;
-}
-
-.card:hover {
-  transform: translateY(-5px);
+  animation: fadeUp 1s ease both;
 }
 
 button {
   background: linear-gradient(45deg, #ff69b4, #ff1493);
   color: white;
   border: none;
-  border-radius: 25px;
-  padding: 12px 24px;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 16px;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+  margin: 10px;
+  transition: transform 0.3s;
 }
 
 button:hover {
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
-body {
-  margin: 0;
-  padding: 30px 15px;
-  text-align: center;
-  font-family: Georgia, serif;
-  color: #a83260;
-  background: linear-gradient(135deg,#ffe4ec,#fff5f8);
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
 }
-h1 { color: #d63384; font-size: 36px; }
-h2 { color: #c2185b; margin-top: 40px; }
-.card {
-  background: white;
-  padding: 25px;
-  margin: 20px auto;
-  max-width: 500px;
-  border-radius: 20px;
-  box-shadow: 0 5px 20px #ffc0cb;
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transition: transform 0.4s;
 }
-button {
-  background: #e75480;
-  color: white;
-  border: 0;
-  border-radius: 25px;
-  padding: 14px 24px;
-  font-size: 16px;
-  cursor: pointer;
+
+.gallery img:hover {
+  transform: scale(1.05) rotate(2deg);
 }
+
+#countdown {
+  color: #e91e63;
+  font-size: 25px;
+}
+
+#letter {
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
 .heart {
   position: fixed;
   bottom: -30px;
-  animation: float 5s linear forwards;
   pointer-events: none;
-}
-@keyframes float {
-  to { transform: translateY(-110vh); opacity: 0; }
-}
-  .heart {
-  position: fixed;
-  bottom: -20px;
-  color: #ff69b4;
-  font-size: 22px;
-  animation: floatUp 6s linear infinite;
-  pointer-events: none;
-  z-index: 999;
+  z-index: 100;
+  animation: floatUp 6s linear forwards;
 }
 
 @keyframes floatUp {
-  0% {
-    transform: translateY(0) rotate(0deg);
-    opacity: 0;
-  }
-  20% { opacity: 1; }
-  100% {
+  to {
     transform: translateY(-110vh) rotate(360deg);
     opacity: 0;
   }
-}
-  /* Smooth appearance */
-.card {
-  animation: fadeUp 1s ease both;
 }
 
 @keyframes fadeUp {
@@ -108,94 +112,16 @@ button {
   }
 }
 
-/* Beautiful photo animation */
-.gallery img {
-  transition: all 0.4s ease;
-  border: 3px solid white;
-}
-
-.gallery img:hover {
-  transform: scale(1.07) rotate(2deg);
-  box-shadow: 0 10px 25px rgba(255, 20, 147, 0.35);
-}
-
-/* Romantic heading glow */
-h1, h2 {
-  animation: softGlow 2s ease-in-out infinite alternate;
-}
-
-@keyframes softGlow {
-  from {
-    text-shadow: 0 0 3px #ffb6d5;
-  }
-  to {
-    text-shadow: 0 0 15px #ff69b4;
-  }
-}
-
-/* Cute button effect */
-button {
-  animation: heartbeat 1.8s infinite;
-}
-
 @keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.04); }
-}
-</style>
-</head>
-<body>
-  <div id="welcomeScreen">
-  <h1>For My Rayan ❤️</h1>
-  <h2>Our Little Love Story</h2>
-  <div class="bigHeart">💗</div>
-  <p>One love. One journey. A thousand memories.</p>
-  <button onclick="openMyHeart()">Open My Heart 💌</button>
-  <p>Forever yours, Maryam ♡</p>
-</div>
-
-<h1>Maryam & Rayan ❤️</h1>
-<p>Our First Anniversary</p>
-<h2>Happy 1 Year, My Love! 💕</h2>
-  <div class="card">
-  <h2>Our Anniversary Countdown 💞</h2>
-  <h1 id="countdown">Loading...</h1>
-  <p>Until our special day, Rayan! ❤️</p>
-</div>
-<p>31 January 2027</p>
-
-<div class="card">
-<h2>Our Love Story 💗</h2>
-<p>We met at university as group mates.
-You loved me but never expressed it.
-So I took the first step and started our conversation.
-And that became the beginning of our beautiful story.</p>
-</div>
-
-<div class="card">
-  <div class="gallery">
-    <img src="photo%201.jpeg" alt="Our Memory 1">
-    <img src="photo2.jpeg" alt="Our Memory 2">
-    <img src="photo3.jpeg" alt="Our Memory 3">
-    <img src="photo4.jpeg" alt="Our Memory 4">
-</div>
-
-<style>
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    margin: 20px 0;
+  50% { transform: scale(1.15); }
 }
 
-.gallery img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+.bigHeart {
+  font-size: 75px;
+  animation: heartbeat 1s infinite;
 }
-  #welcomeScreen {
+
+#welcomeScreen {
   position: fixed;
   inset: 0;
   z-index: 10000;
@@ -206,148 +132,178 @@ And that became the beginning of our beautiful story.</p>
   align-items: center;
   text-align: center;
   padding: 25px;
-  box-sizing: border-box;
+  transition: opacity 1s ease;
 }
 
 #welcomeScreen h1 {
-  color: #c2185b;
-  font-size: 34px;
-}
-
-#welcomeScreen h2 {
-  color: #ad1457;
+  font-size: 36px;
 }
 
 #welcomeScreen p {
   color: #880e4f;
 }
 
-.bigHeart {
-  font-size: 75px;
-  animation: heartbeat 1s infinite;
-}
+@media (max-width: 450px) {
+  .gallery img {
+    height: 160px;
+  }
 
-#welcomeScreen button {
-  margin: 20px;
-  padding: 15px 28px;
-  background: #e91e63;
-  color: white;
-  border: none;
-  border-radius: 30px;
-  font-size: 17px;
-  cursor: pointer;
+  #countdown {
+    font-size: 20px;
+  }
 }
 </style>
-<h2>Reasons Why I Love You 🥰</h2>
-<p>Your possessiveness ❤️</p>
-<p>The way you care for me 💕</p>
-<p>The way you make me smile 🥺</p>
+</head>
+
+<body>
+
+<!-- Welcome Screen -->
+<div id="welcomeScreen">
+  <h1>For My Rayan ❤️</h1>
+  <h2>Our Little Love Story</h2>
+  <div class="bigHeart">💗</div>
+  <p>One love. One journey. A thousand memories.</p>
+  <button id="openHeartBtn">Open My Heart 💌</button>
+  <p>Forever yours, Maryam ♡</p>
+</div>
+
+<h1>Maryam & Rayan ❤️</h1>
+<p>Our First Anniversary</p>
+<h2>Happy 1 Year, My Love! 💕</h2>
+
+<div class="card">
+  <h2>Our Anniversary Countdown 💞</h2>
+  <h1 id="countdown">Loading...</h1>
+  <p>Until our special day, Rayan! ❤️</p>
+  <p>31 January 2027</p>
 </div>
 
 <div class="card">
-<h2>A Letter For You 💌</h2>
-<button onclick="document.getElementById('letter').hidden = !document.getElementById('letter').hidden">
-Open My Love Letter
-</button>
-<p id="letter" hidden>
-Rayan, I would choose you every single time.
-Thank you for being my happiness.
-I love you so much.
-Forever yours, Maryam ❤️
-</p>
+  <h2>Our Love Story 💗</h2>
+  <p>
+    We met at university as group mates.
+    You loved me but never expressed it.
+    So I took the first step and started our conversation.
+    And that became the beginning of our beautiful story.
+  </p>
 </div>
 
 <div class="card">
-<h2>Forever Us ❤️</h2>
-<p>One year down, forever to go.</p>
-<button onclick="alert('I love you endlessly, Rayan! ❤️')">
-Your Surprise 🎁
-</button>
+  <h2>Our Beautiful Memories 📸</h2>
+  <div class="gallery">
+    <img src="photo%201.jpeg" alt="Our Memory 1">
+    <img src="photo2.jpeg" alt="Our Memory 2">
+    <img src="photo3.jpeg" alt="Our Memory 3">
+    <img src="photo4.jpeg" alt="Our Memory 4">
+  </div>
+</div>
+
+<div class="card">
+  <h2>Reasons Why I Love You 🥰</h2>
+  <p>Your possessiveness ❤️</p>
+  <p>The way you care for me 💕</p>
+  <p>The way you make me smile 🥺</p>
+</div>
+
+<div class="card">
+  <h2>A Letter For You 💌</h2>
+  <button id="letterBtn">Open My Love Letter</button>
+  <p id="letter" hidden>
+To My Dearest Rayan ❤️
+
+Happy 1 Year of Togetherness, My Love!
+
+I love your possessiveness, the way you care for me,
+and the way you make me smile whenever I am upset.
+
+If I had a thousand chances to choose someone,
+I would choose you every single time.
+
+You are my favourite person and my favourite part
+of every day.
+
+I love you so much, Rayan.
+
+Forever yours,
+Maryam ❤️
+  </p>
+</div>
+
+<div class="card">
+  <h2>A Little Surprise For You 💌</h2>
+  <button id="surpriseBtn">Click My Heart ❤️</button>
+  <p id="loveMessage"></p>
+</div>
+
+<div class="card">
+  <h2>Forever Us ❤️</h2>
+  <p>One year down, forever to go. 💕</p>
 </div>
 
 <script>
-setInterval(() => {
-  const h = document.createElement('span');
-  h.className = 'heart';
-  h.textContent = '❤️';
-  h.style.left = Math.random()*100+'vw';
-  h.style.fontSize = '22px';
-  document.body.appendChild(h);
-  setTimeout(() => h.remove(),5000);
-},700);
-</script>
-<script>
+// Welcome screen button
+document.getElementById("openHeartBtn").addEventListener("click", function() {
+  const welcome = document.getElementById("welcomeScreen");
+  welcome.style.opacity = "0";
+
+  setTimeout(function() {
+    welcome.style.display = "none";
+  }, 1000);
+});
+
+// Anniversary countdown
 function updateCountdown() {
-  const anniversary = new Date("2027-01-31T00:00:00").getTime();
-  const now = new Date().getTime();
+  const anniversary = new Date("2027-01-31T00:00:00+05:00").getTime();
+  const now = Date.now();
   const difference = anniversary - now;
+  const display = document.getElementById("countdown");
 
   if (difference <= 0) {
-    document.getElementById("countdown").innerHTML =
-      "Happy Anniversary, My Love! ❤️";
+    display.textContent = "Happy Anniversary, My Love! ❤️";
     return;
   }
 
-  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
-  const minutes = Math.floor((difference / (1000 * 60)) % 60);
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor((difference / 3600000) % 24);
+  const minutes = Math.floor((difference / 60000) % 60);
   const seconds = Math.floor((difference / 1000) % 60);
 
-  document.getElementById("countdown").innerHTML =
+  display.textContent =
     days + " Days " + hours + " Hours " +
     minutes + " Minutes " + seconds + " Seconds ❤️";
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
-</script>
-  <div class="card">
-  <h2>A Little Surprise for You 💌</h2>
-  <button onclick="showLove()">Click My Heart ❤️</button>
-  <p id="loveMessage"></p>
-</div>
 
-<script>
-function showLove() {
-  document.getElementById("loveMessage").innerHTML =
+// Love letter button
+document.getElementById("letterBtn").addEventListener("click", function() {
+  const letter = document.getElementById("letter");
+  letter.hidden = !letter.hidden;
+  this.textContent = letter.hidden ? "Open My Love Letter" : "Close My Love Letter";
+});
+
+// Surprise button
+document.getElementById("surpriseBtn").addEventListener("click", function() {
+  document.getElementById("loveMessage").textContent =
     "Rayan, no matter how many times I live this life, I'll always choose you. ❤️ Forever yours, Maryam! 💕";
-}
-</script>
-  <script>
+});
+
+// Floating hearts
 setInterval(function() {
   const heart = document.createElement("div");
   heart.className = "heart";
-  heart.innerHTML = "💗";
+  heart.textContent = Math.random() > 0.5 ? "💗" : "💕";
   heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 15) + "px";
   document.body.appendChild(heart);
 
   setTimeout(function() {
     heart.remove();
   }, 6000);
-}, 500);
-    <script>
-function openMyHeart() {
-  const welcome = document.getElementById("welcomeScreen");
-  welcome.style.opacity = "0";
-  welcome.style.transition = "opacity 1s ease";
-
-  setTimeout(function() {
-    welcome.style.display = "none";
-  }, 1000);
-}
-    <script>
-function openMyHeart() {
-  const welcome = document.getElementById("welcomeScreen");
-
-  welcome.style.transition = "opacity 1s ease";
-  welcome.style.opacity = "0";
-
-  setTimeout(function() {
-    welcome.style.display = "none";
-  }, 1000);
-}
+}, 700);
 </script>
-</script>
-</script>
+
 </body>
 </html>
+
