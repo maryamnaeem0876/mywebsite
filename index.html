@@ -92,6 +92,56 @@ button {
     opacity: 0;
   }
 }
+  /* Smooth appearance */
+.card {
+  animation: fadeUp 1s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Beautiful photo animation */
+.gallery img {
+  transition: all 0.4s ease;
+  border: 3px solid white;
+}
+
+.gallery img:hover {
+  transform: scale(1.07) rotate(2deg);
+  box-shadow: 0 10px 25px rgba(255, 20, 147, 0.35);
+}
+
+/* Romantic heading glow */
+h1, h2 {
+  animation: softGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow {
+  from {
+    text-shadow: 0 0 3px #ffb6d5;
+  }
+  to {
+    text-shadow: 0 0 15px #ff69b4;
+  }
+}
+
+/* Cute button effect */
+button {
+  animation: heartbeat 1.8s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
 </style>
 </head>
 <body>
