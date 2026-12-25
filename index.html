@@ -287,10 +287,36 @@ document.getElementById("letterBtn").addEventListener("click", function() {
 });
 
 // Surprise button
+
+// Surprise button with floating hearts
 document.getElementById("surpriseBtn").addEventListener("click", function() {
-  document.getElementById("loveMessage").textContent =
+  const message = document.getElementById("loveMessage");
+
+  message.textContent =
     "Rayan, no matter how many times I live this life, I'll always choose you. ❤️ Forever yours, Maryam! 💕";
+
+  for (let i = 0; i < 25; i++) {
+    const heart = document.createElement("span");
+    heart.textContent = "❤️";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.bottom = "-30px";
+    heart.style.fontSize = "25px";
+    heart.style.zIndex = "9999";
+    heart.style.pointerEvents = "none";
+    document.body.appendChild(heart);
+
+    heart.animate([
+      { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+      { transform: "translateY(-100vh) rotate(360deg)", opacity: 0 }
+    ], {
+      duration: 3000 + Math.random() * 2000
+    });
+
+    setTimeout(() => heart.remove(), 5000);
+  }
 });
+
 
 // Floating hearts
 setInterval(function() {
