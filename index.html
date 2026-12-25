@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maryam & Rayan ❤️</title>
+<style>
+body {
+  margin: 0;
+  padding: 30px 15px;
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #a83260;
+  background: linear-gradient(135deg,#ffe4ec,#fff5f8);
+}
+h1 { color: #d63384; font-size: 36px; }
+h2 { color: #c2185b; margin-top: 40px; }
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #ffc0cb;
+}
+button {
+  background: #e75480;
+  color: white;
+  border: 0;
+  border-radius: 25px;
+  padding: 14px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 5s linear forwards;
+  pointer-events: none;
+}
+@keyframes float {
+  to { transform: translateY(-110vh); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<h1>Maryam & Rayan ❤️</h1>
+<p>Our First Anniversary</p>
+<h2>Happy 1 Year, My Love! 💕</h2>
+<p>31 January 2027</p>
+
+<div class="card">
+<h2>Our Love Story 💗</h2>
+<p>We met at university as group mates.
+You loved me but never expressed it.
+So I took the first step and started our conversation.
+And that became the beginning of our beautiful story.</p>
+</div>
+
+<div class="card">
+<h2>Reasons Why I Love You 🥰</h2>
+<p>Your possessiveness ❤️</p>
+<p>The way you care for me 💕</p>
+<p>The way you make me smile 🥺</p>
+</div>
+
+<div class="card">
+<h2>A Letter For You 💌</h2>
+<button onclick="document.getElementById('letter').hidden = !document.getElementById('letter').hidden">
+Open My Love Letter
+</button>
+<p id="letter" hidden>
+Rayan, I would choose you every single time.
+Thank you for being my happiness.
+I love you so much.
+Forever yours, Maryam ❤️
+</p>
+</div>
+
+<div class="card">
+<h2>Forever Us ❤️</h2>
+<p>One year down, forever to go.</p>
+<button onclick="alert('I love you endlessly, Rayan! ❤️')">
+Your Surprise 🎁
+</button>
+</div>
+
+<script>
+setInterval(() => {
+  const h = document.createElement('span');
+  h.className = 'heart';
+  h.textContent = '❤️';
+  h.style.left = Math.random()*100+'vw';
+  h.style.fontSize = '22px';
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(),5000);
+},700);
+</script>
+
+</body>
+</html>
