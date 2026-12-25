@@ -325,6 +325,17 @@ setInterval(function() {
     heart.remove();
   }, 6000);
 }, 500);
+    <script>
+function openMyHeart() {
+  const welcome = document.getElementById("welcomeScreen");
+  welcome.style.opacity = "0";
+  welcome.style.transition = "opacity 1s ease";
+
+  setTimeout(function() {
+    welcome.style.display = "none";
+  }, 1000);
+}
+</script>
 </script>
 </body>
 </html>
