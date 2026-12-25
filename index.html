@@ -213,5 +213,18 @@ function showLove() {
     "Rayan, no matter how many times I live this life, I'll always choose you. ❤️ Forever yours, Maryam! 💕";
 }
 </script>
+  <script>
+setInterval(function() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+
+  setTimeout(function() {
+    heart.remove();
+  }, 6000);
+}, 500);
+</script>
 </body>
 </html>
