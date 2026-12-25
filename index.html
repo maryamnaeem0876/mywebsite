@@ -242,13 +242,16 @@ Maryam ❤️
 
 <script>
 // Welcome screen button
-document.getElementById("openHeartBtn").addEventListener("click", function() {
+window.addEventListener("DOMContentLoaded", function() {
+  const button = document.getElementById("openHeartBtn");
   const welcome = document.getElementById("welcomeScreen");
-  welcome.style.opacity = "0";
 
-  setTimeout(function() {
-    welcome.style.display = "none";
-  }, 1000);
+  button.addEventListener("click", function() {
+    welcome.style.opacity = "0";
+    setTimeout(function() {
+      welcome.style.display = "none";
+    }, 1000);
+  });
 });
 
 // Anniversary countdown
