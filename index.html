@@ -175,6 +175,35 @@ button:hover {
   color: #8b3a62;
   font-size: 16px;
 }
+  .journey {
+  position: relative;
+  padding-left: 35px;
+}
+
+.journey h3 {
+  position: relative;
+  border-left: none;
+  margin-left: 0;
+  padding-left: 15px;
+}
+
+.journey h3::before {
+  content: "♥";
+  position: absolute;
+  left: -35px;
+  color: #ff1493;
+  font-size: 20px;
+}
+
+.journey h3::after {
+  content: "";
+  position: absolute;
+  left: -27px;
+  top: 20px;
+  height: 65px;
+  width: 2px;
+  background: #ff69b4;
+}
 </style>
 </head>
 
